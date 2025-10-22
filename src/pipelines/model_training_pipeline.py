@@ -42,5 +42,5 @@ def model_training_pipeline(
     )
 
     evaluation_component(  # type: ignore
-        predictions=inference_task.outputs["predictions"],
+        predictions=inference_task.outputs["predictions"]
     )
